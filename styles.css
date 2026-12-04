@@ -154,11 +154,12 @@ a.card:hover,.card.lift:hover{transform:translateY(-3px);box-shadow:0 16px 40px 
 /* contact */
 .contact-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:32px;align-items:start}
 form.card{padding:32px}
+.contact-grid>*,.field-row>*,.split>*,.hero .wrap>*{min-width:0}
 .field{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
 .field-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 label{font-weight:600;font-size:15px;color:var(--navy)}
 .opt{font-weight:500;color:var(--ink-soft)}
-input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+input,select,textarea{width:100%;max-width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
 input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:none;box-shadow:0 0 0 3px rgba(45,118,180,.15)}
 textarea{min-height:140px;resize:vertical}
 .hp{position:absolute;left:-9999px}
@@ -273,6 +274,8 @@ textarea{min-height:140px;resize:vertical}
   .site-footer .wrap.cols{grid-template-columns:1fr}
   .cta-box{padding:36px 26px}
   .svc{grid-template-columns:1fr}
+  form.card{padding:22px}
+  .side .item{padding:18px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media (max-width:640px){.claim-head span{display:none}.claim{padding:20px}}
