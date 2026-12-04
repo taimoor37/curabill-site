@@ -54,8 +54,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .menu-btn svg{width:22px;height:22px}
 
 /* hero */
-.hero{background:linear-gradient(180deg,#fff 0%,var(--paper) 100%);padding:72px 0 88px}
-.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero{background:linear-gradient(180deg,#fff 0%,var(--paper) 100%);padding:28px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+.hero .wrap>div:first-child{padding-top:36px}
 .hero h1 em{font-style:normal;color:var(--blue)}
 .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
 .trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:34px;padding:0;list-style:none;color:var(--ink-soft);font-size:15px;font-weight:600}
@@ -133,7 +134,7 @@ a.card:hover,.card.lift:hover{transform:translateY(-3px);box-shadow:0 16px 40px 
 .cta-box p{margin-top:10px;max-width:560px}
 
 /* page hero */
-.page-hero{padding:68px 0 48px;background:linear-gradient(180deg,#fff 0%,var(--paper) 100%)}
+.page-hero{padding:36px 0 40px;background:linear-gradient(180deg,#fff 0%,var(--paper) 100%)}
 .page-hero h1{margin-top:12px;font-size:clamp(34px,4.6vw,52px)}
 
 /* service detail */
@@ -205,7 +206,8 @@ textarea{min-height:140px;resize:vertical}
 @media (max-width:640px){
   body{font-size:16px}
   section{padding:64px 0}
-  .hero{padding:48px 0 64px}
+  .hero{padding:24px 0 56px}
+  .hero .wrap>div:first-child{padding-top:0}
   .g3,.g2,.process,.field-row{grid-template-columns:1fr}
   .site-footer .wrap.cols{grid-template-columns:1fr}
   .cta-box{padding:36px 26px}
