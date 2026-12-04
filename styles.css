@@ -41,10 +41,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .site-header.scrolled{border-bottom-color:var(--line);box-shadow:0 4px 18px rgba(11,15,42,.05)}
 .site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
 .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;line-height:1}
-.brand img{width:46px;height:auto}
+.brand img{width:54px;height:auto}
 .brand .name{display:flex;flex-direction:column}
-.brand b{font-size:23px;font-weight:800;color:#2F3A3D;letter-spacing:-.02em}
-.brand small{font-size:13px;font-weight:600;color:#2F3A3D;letter-spacing:.02em;margin-top:2px}
+.brand b{font-size:26px;font-weight:800;color:#2F3A3D;letter-spacing:-.02em}
+.brand small{font-size:14px;font-weight:600;color:#2F3A3D;letter-spacing:.02em;margin-top:2px}
 .nav{display:flex;align-items:center;gap:28px}
 .nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
 .nav ul a{text-decoration:none;font-weight:600;font-size:16px;color:var(--ink-soft);padding-block:6px;border-bottom:2px solid transparent}
@@ -143,6 +143,9 @@ a.card:hover,.card.lift:hover{transform:translateY(-3px);box-shadow:0 16px 40px 
 .svc ul{margin:12px 0 0;padding-left:20px;color:var(--ink-soft)}
 .svc p{color:var(--ink-soft);margin-top:8px;max-width:760px}
 
+/* banner photo */
+.banner{width:100%;height:clamp(200px,28vw,340px);object-fit:cover;border-radius:20px;box-shadow:0 20px 50px rgba(11,15,42,.10)}
+
 /* hipaa */
 .statement{background:#fff;border:1px solid var(--line);border-left:5px solid var(--blue);border-radius:var(--radius);padding:30px 32px;font-size:18px;color:var(--ink)}
 .notice{font-size:14px;color:var(--ink-soft);margin-top:18px}
@@ -166,7 +169,7 @@ textarea{min-height:140px;resize:vertical}
 .side b{display:block;color:var(--navy)}
 .side a,.side span{color:var(--ink-soft);text-decoration:none;font-size:16px}
 .side a:hover{color:var(--blue)}
-.side img{border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+.side img{border-radius:var(--radius);width:100%;height:auto;object-fit:cover}
 
 /* footer */
 .site-footer{background:var(--navy);color:#AEB9CF;padding:64px 0 0;margin-top:0}
